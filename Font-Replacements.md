@@ -9,37 +9,37 @@ Because some of the tools we make might want to follow the original graphical st
 
 The following fonts are all offered under a freeware or open license, and will replace the commercial fonts. 
 
-**Montreal Heavy**
+**Montreal Heavy** is replaced by 
 _Tondu_
 FREE
 https://www.fontzillion.com/fonts/the-northern-block/tondu
  
-**Montreal DemiBold**
+**Montreal DemiBold** is replaced by 
 _Hussar Nova_
 SIL Open Font License (OFL)
 https://www.fontzillion.com/fonts/cannot-into-space-fonts/hussar-nova
  
-**Red Circle**
+**Red Circle** is replaced by 
 _CuppaJoe_
 Freeware
 https://www.fontzillion.com/fonts/nicks-fonts/cuppajoe
  
-**Tahoma**
+**Tahoma** is replaced by 
 _M+ 1c_
 Freeware
 https://www.fontzillion.com/fonts/m-fonts/m-1c
 
-**Veranda**
+**Veranda** is replaced by 
 _DejaVu Sans_
 Freeware
 https://www.fontzillion.com/fonts/dejavu/dejavu-sans
  
-**Courier New**
+**Courier New** is replaced by 
 _TexGyreCursor_
 GUST Font License
 https://www.fontzillion.com/fonts/gust-e-foundry/texgyrecursor
  
-**Digital**
+**Digital** is replaced by 
 _SF Laundromatic_
 Freeware/Non-Commercial
 https://www.fontzillion.com/fonts/shyfoundry/sf-laundromatic
